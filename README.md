@@ -1,5 +1,10 @@
 # supabase-apk-patcher
 
+![Python](https://img.shields.io/badge/python-3.x-blue.svg)
+![Android](https://img.shields.io/badge/platform-Android-green.svg)
+![Flutter](https://img.shields.io/badge/framework-Flutter-02569B.svg)
+![Supabase](https://img.shields.io/badge/backend-Supabase-3ECF8E.svg)
+
 A small tool for a very specific, narrow situation: you own/administer a
 Flutter (often FlutterFlow-generated) Android app whose Supabase project
 URL and anon key are hardcoded into the compiled release binary
