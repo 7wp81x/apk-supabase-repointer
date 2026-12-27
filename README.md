@@ -4,6 +4,7 @@
 ![Android](https://img.shields.io/badge/platform-Android-green.svg)
 ![Flutter](https://img.shields.io/badge/framework-Flutter-02569B.svg)
 ![Supabase](https://img.shields.io/badge/backend-Supabase-3ECF8E.svg)
+![License](https://img.shields.io/badge/license-MIT-blue.svg)
 
 A small tool for a very specific, narrow situation: you own/administer a
 Flutter (often FlutterFlow-generated) Android app whose Supabase project
@@ -371,3 +372,7 @@ Database → Replication in the new project's dashboard.
 - Treat any keystore as a long-lived credential: store it outside the
   repo entirely (e.g. a password manager or secrets vault) and pass its
   path via `--keystore` at run time rather than checking it in anywhere.
+
+## License
+
+MIT — see [LICENSE](LICENSE).
